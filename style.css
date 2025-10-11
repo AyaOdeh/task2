@@ -1,0 +1,157 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4cb;
+
+}
+
+h1 , h2 {
+    
+    text-align: center;
+   
+}
+h1{
+     margin: 30px;
+     padding: 50px;
+}
+section h2 :hover{
+    color: whitesmoke;
+    background: black;
+}
+
+nav {
+    background: black;
+    color: whitesmoke;
+    padding: 10px 0;
+    border-radius: 15px;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+     
+}
+
+nav a {
+    color: whitesmoke;
+    text-decoration: none ;
+    padding: 10px 15px;
+    transition: 20ms;
+    font-size: large;
+    
+    
+}
+
+nav a:hover {
+    background: whitesmoke;
+    color: black;
+    border-radius: 15px;
+}
+
+
+section {
+    padding: 20px;
+    margin: 20px;
+    background: whitesmoke;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px black;
+    transition:all 2s ease ; 
+}
+
+section:hover{
+    padding: 40px;
+    margin: 40px;
+    background: black;
+    color: whitesmoke;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;    
+
+
+    border-radius: 10px;
+    
+
+} 
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    background: black;
+    color: whitesmoke;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 20px;
+}
+ul li:hover{
+    margin: 10px 0;
+    padding: 15px;
+    color: black;
+    background: whitesmoke;
+    transition:all 1s ease ; 
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;    
+
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}
+
+form label {
+    margin: 10px 0 5px;
+}
+
+form input, form textarea {
+    padding: 10px;
+    border: 1px solid #e2e2e2 ;
+    border-radius: 5px;
+}
+
+form input[type="submit"] {
+    background: black;
+    color: whitesmoke;
+    border: none;
+    cursor: pointer;
+    transition:  0.5s;
+}
+
+form input[type="submit"]:hover {
+    background: whitesmoke;
+    color: black;
+   border: 1px solid black;
+   transition: 2s;
+}
+
+
+@media (max-width: 750px) {
+    nav {
+        text-align: center;
+        margin: 0 0 0 10px;
+    }
+
+    nav a {
+        display: inline-block;
+       margin: 10px;
+       padding: 10px;
+        
+    }
+   h1{
+    padding: 80px;
+   }
+    section {
+        margin: 10px;
+    }
+}
+footer{
+     text-align: center;
+    background: black;
+    color: whitesmoke;
+}
